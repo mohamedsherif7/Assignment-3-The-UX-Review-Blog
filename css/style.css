@@ -64,7 +64,7 @@ color: #ff6900;
 ul {
     display: flex;
     list-style: none;
-    gap: 5%;
+    gap: 2%;
 }
 .header-middle-section li:hover{
     color: #ff6900;
@@ -73,6 +73,14 @@ ul {
     text-decoration: inherit;
     color: inherit;
 }
+/********************target color bonus************/
+body:has(#home:target) .header-middle-section a[href="#home"],
+body:has(#art:target) .header-middle-section a[href="#art"],
+body:has(#autho:target) .header-middle-section a[href="#autho"],
+body:has(#com:target) .header-middle-section a[href="#com"] {
+color: #ff6900;
+}
+/*************************************************/
 .sub-button{
     background-color: #ffd15b;
     border: solid black 2px;
@@ -87,7 +95,7 @@ ul {
     color: inherit;
 }
 .parent-mid-sec{
-    width: 50%;
+    width: 60%;
 }
 .logo{
     white-space: nowrap;
@@ -202,6 +210,16 @@ ul {
     position: absolute;
     top: 15%;
     right: 5%;
+    transform: rotate(20deg);
+}
+.floting-box3{
+    width: 200px;
+    height: 200px;
+    /* z-index: -1; */
+    background-color: #e6d878;
+    position: absolute;
+    bottom: 10%;
+    right: 60%;
     transform: rotate(20deg);
 }
 
