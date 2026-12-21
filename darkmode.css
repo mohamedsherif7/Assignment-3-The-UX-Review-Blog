@@ -1,0 +1,134 @@
+.dark-btn .icon-sun{ display: none; }
+:where(body:has(#dark-toggle:checked)) .dark-btn .icon-moon{ display: none; }
+:where(body:has(#dark-toggle:checked)) .dark-btn .icon-sun{ display: inline-block; color: white; }
+/**********************************************/
+
+:where(body:has(#dark-toggle:checked)) .header{
+    border: solid rgb(255, 255, 255) 2px;
+    background-color: rgb(0, 0, 0);
+
+}
+:where(body:has(#dark-toggle:checked)) .sub-button-menu-panel{
+    border-color: rgb(255, 255, 255);
+}
+:where(body:has(#dark-toggle:checked)) .sub-button{
+    border-color: rgb(255, 255, 255);
+}
+
+:where(body:has(#dark-toggle:checked)) .header a{
+    color: white;
+}
+:where(body:has(#dark-toggle:checked)) .header .span-navtext-blk{
+    color: white;
+}
+:where(body:has(#dark-toggle:checked)) .first-sec .first-h{
+    color: white;
+}
+:where(body:has(#dark-toggle:checked)) .first-sec{
+background-color: #6d6840;
+}
+:where(body:has(#dark-toggle:checked)) .white-box{
+background-color: #000000;
+}
+:where(body:has(#dark-toggle:checked)) .white-box p{
+color: white;
+}
+:where(body:has(#dark-toggle:checked)) .f-sec-rightb{
+background-color: black;
+}
+:where(body:has(#dark-toggle:checked)) .f-sec-rightb span{
+color: rgb(255, 255, 255);
+}
+:where(body:has(#dark-toggle:checked)) .header i{
+color: rgb(255, 255, 255);
+}
+:where(body:has(#dark-toggle:checked)) .menu-panel{
+background-color: #000000;
+}
+/***************first sec and nav done*********************************/
+:where(body:has(#dark-toggle:checked)) .dark-background{
+background-color: #000000;
+border: white;
+}
+
+:where(body:has(#dark-toggle:checked)) .dark-background {
+background-color: #000000;
+border-color: white;
+}
+:where(body:has(#dark-toggle:checked)) .card-holder2,
+:where(body:has(#dark-toggle:checked)) .card-holder3, 
+:where(body:has(#dark-toggle:checked)) .card-holder{
+background-color: #000000;
+border-color: white;
+box-shadow: 4px 4px 0 rgb(246, 246, 246);
+}
+:where(body:has(#dark-toggle:checked)) .card-holder .tech-box,
+:where(body:has(#dark-toggle:checked)) .card-holder2 .design-box, 
+:where(body:has(#dark-toggle:checked)) .card-holder3 .CULTURE-box{
+box-shadow: 4px 4px 0 rgb(246, 246, 246);
+border-color: rgb(0, 0, 0);
+}
+
+:where(body:has(#dark-toggle:checked)) .card-holder p,
+:where(body:has(#dark-toggle:checked)) .card-holder2 p, 
+:where(body:has(#dark-toggle:checked)) .card-holder3 p{
+
+color:white;
+}
+:where(body:has(#dark-toggle:checked)) .card-holder span,
+:where(body:has(#dark-toggle:checked)) .card-holder2 span, 
+:where(body:has(#dark-toggle:checked)) .card-holder3 span{
+
+color:white;
+}
+:where(body:has(#dark-toggle:checked)) .card-holder h4,
+:where(body:has(#dark-toggle:checked)) .card-holder2 h4, 
+:where(body:has(#dark-toggle:checked)) .card-holder3 h4{
+
+color:white;
+}
+:where(body:has(#dark-toggle:checked)) .side-box{
+    background-color: #000000;
+    border-color: white;
+    box-shadow: 4px 4px 0 rgb(246, 246, 246);
+}
+:where(body:has(#dark-toggle:checked)) .side-box h3,
+:where(body:has(#dark-toggle:checked)) .side-box h4,
+:where(body:has(#dark-toggle:checked)) .side-box h5,
+:where(body:has(#dark-toggle:checked)) .side-box p{
+color: white;
+}
+:where(body:has(#dark-toggle:checked)) .review-box{
+    background-color: #3f3f3f8b;
+    border-color: white;
+    box-shadow: 4px 4px 0 rgb(246, 246, 246);
+}
+:where(body:has(#dark-toggle:checked)) .join-sec h3,
+:where(body:has(#dark-toggle:checked)) .join-sec i,
+:where(body:has(#dark-toggle:checked)) .join-sec span,
+:where(body:has(#dark-toggle:checked)) .join-sec p{
+color: white;
+}
+:where(body:has(#dark-toggle:checked)) .join-btn{
+background-color: white;
+border-color: #000000;
+box-shadow: 4px 4px 0 rgb(55, 55, 55);
+color: black;
+}
+:where(body:has(#dark-toggle:checked)) .join-btn i{
+    color: #000000;
+}
+:where(body:has(#dark-toggle:checked)) .dark-border-bottom{
+    border-bottom: solid 5px rgb(255, 255, 255);
+}
+:where(body:has(#dark-toggle:checked)) .dark-border-footer{
+    border-top: solid 5px rgb(255, 255, 255);
+}
+:where(body:has(#dark-toggle:checked)) .dark-h3 span,
+:where(body:has(#dark-toggle:checked)) .dark-h3 h3{
+    color: white;
+}
+:where(body:has(#dark-toggle:checked)) .black-box{
+    /* border-color: white; */
+    box-shadow: 4px 4px 0 rgb(246, 246, 246);
+}
