@@ -21,6 +21,12 @@ html{
 .flex-just-center{
     justify-content: center;
 }
+.space-between{
+    justify-content: space-between;
+}
+.biggericon{
+    font-size: 23px;
+}
 /**************************************
             header
 ***************************************/
